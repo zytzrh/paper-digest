@@ -39,31 +39,13 @@
     "title": "PFedMA: Who Should Join Next as Federated Multi-Agent Orchestration Evolves?",
     "arxiv_id": "2610.19458",
     "tier": "worth_noting",
-    "date_shown": "2026-11-14T16:22:25.673632"
+    "date_shown": "2026-11-28T17:55:53.559229"
   },
   "2610.27645": {
     "title": "CUA-Recovery: Benchmarking Error Recovery in Long-Horizon Computer-Use Agents",
     "arxiv_id": "2610.27645",
     "tier": "must_read",
     "date_shown": "2026-11-14T16:22:25.673632"
-  },
-  "2610.35201": {
-    "title": "DTCA: Denoising Token Credit Assignment for Reinforcement Learning in Diffusion Language Models",
-    "arxiv_id": "2610.35201",
-    "tier": "worth_noting",
-    "date_shown": "2026-10-29T16:33:57.171392"
-  },
-  "2610.30435": {
-    "title": "Self-Assessment Reinforcement Learning for Search-State Awareness in Retrieval-Augmented Large Language Models",
-    "arxiv_id": "2610.30435",
-    "tier": "worth_noting",
-    "date_shown": "2026-10-29T16:33:57.171392"
-  },
-  "2610.22684": {
-    "title": "AlphaBet: Reinforcement Learning for LLM Event Forecasting Agents",
-    "arxiv_id": "2610.22684",
-    "tier": "worth_noting",
-    "date_shown": "2026-10-29T16:33:57.171392"
   },
   "2610.40618v1": {
     "title": "An ODE-based Sampler for Discrete Diffusion Models",
