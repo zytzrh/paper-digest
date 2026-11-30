@@ -47,12 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-11-14T16:22:25.673632"
   },
-  "2610.39293": {
-    "title": "Unlocking Any-Order Generation in Pretrained Autoregressive Image Models",
-    "arxiv_id": "2610.39293",
-    "tier": "worth_noting",
-    "date_shown": "2026-10-31T15:35:29.607009"
-  },
   "2610.42084v1": {
     "title": "RangeSWA: Training-Free Length Extrapolation for Continuous Diffusion Language Models",
     "arxiv_id": "2610.42084v1",
@@ -940,5 +934,53 @@
     "arxiv_id": "2611.34158v1",
     "tier": "worth_noting",
     "date_shown": "2026-11-27T19:19:27.262796"
+  },
+  "2611.37801v1": {
+    "title": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
+    "arxiv_id": "2611.37801v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-11-30T23:05:17.688946"
+  },
+  "2611.37573v1": {
+    "title": "A Boltzmann Kernel for Discrete Diffusion: How Locality and Equivariance Explain Creativity",
+    "arxiv_id": "2611.37573v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-11-30T23:05:17.688946"
+  },
+  "2611.37906v1": {
+    "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+    "arxiv_id": "2611.37906v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-11-30T23:05:17.688946"
+  },
+  "2611.37737v1": {
+    "title": "What an RL agent relearns, retains and overlooks when its world is patched",
+    "arxiv_id": "2611.37737v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-11-30T23:05:17.688946"
+  },
+  "2611.37679v1": {
+    "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
+    "arxiv_id": "2611.37679v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-11-30T23:05:17.688946"
+  },
+  "2611.37624v1": {
+    "title": "ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning",
+    "arxiv_id": "2611.37624v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-11-30T23:05:17.688946"
+  },
+  "2611.37216v1": {
+    "title": "Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems",
+    "arxiv_id": "2611.37216v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-11-30T23:05:17.688946"
+  },
+  "2611.36935": {
+    "title": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
+    "arxiv_id": "2611.36935",
+    "tier": "worth_noting",
+    "date_shown": "2026-11-30T23:05:17.688946"
   }
 }
