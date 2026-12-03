@@ -47,48 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-11-14T16:22:25.673632"
   },
-  "2610.42084v1": {
-    "title": "RangeSWA: Training-Free Length Extrapolation for Continuous Diffusion Language Models",
-    "arxiv_id": "2610.42084v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-02T19:57:23.221899"
-  },
-  "2610.42068v1": {
-    "title": "RAMA: Retrieval-Augmented Multi-Agent Routing with Episodic Memory for LEO Satellite Networks",
-    "arxiv_id": "2610.42068v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-02T19:57:23.221899"
-  },
-  "2610.41574v1": {
-    "title": "BYOD: Build Your Own DLM - Efficient Autoregressive-to-Diffusion Language Model Conversion",
-    "arxiv_id": "2610.41574v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-02T19:57:23.221899"
-  },
-  "2610.41563v1": {
-    "title": "ORION: An Outcome-Driven LLM Advisor for RL-Based Multi-Domain 6G Slice Placement",
-    "arxiv_id": "2610.41563v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-02T19:57:23.221899"
-  },
-  "2610.39276": {
-    "title": "MemSteer: Turning User Histories into Supervision for Agent Memory Optimization",
-    "arxiv_id": "2610.39276",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-02T19:57:23.221899"
-  },
-  "2610.31222": {
-    "title": "GLOW-FM: Efficient Generative Low-Light Image Enhancement with One-Step Latent Flow Matching",
-    "arxiv_id": "2610.31222",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-02T19:57:23.221899"
-  },
-  "2610.34722": {
-    "title": "CEPO: A General Framework for Improving Prompt Optimization in Multi-Agent Systems",
-    "arxiv_id": "2610.34722",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-02T19:57:23.221899"
-  },
   "2611.03454v1": {
     "title": "Online Class Posteriors for Interpretable and Controllable Discrete Diffusion",
     "arxiv_id": "2611.03454v1",
@@ -982,5 +940,89 @@
     "arxiv_id": "2611.36935",
     "tier": "worth_noting",
     "date_shown": "2026-11-30T23:05:17.688946"
+  },
+  "2612.04274v1": {
+    "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+    "arxiv_id": "2612.04274v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.03943v1": {
+    "title": "Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry",
+    "arxiv_id": "2612.03943v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.03884v1": {
+    "title": "Learning over Imagined Observations for N-Agent Ad Hoc Teamwork",
+    "arxiv_id": "2612.03884v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.03882v1": {
+    "title": "Eq-WaLa: Equivariant Augmentation and Regularization for Wavelet Latent Flow Matching",
+    "arxiv_id": "2612.03882v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.03867v1": {
+    "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+    "arxiv_id": "2612.03867v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.03855v1": {
+    "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies",
+    "arxiv_id": "2612.03855v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.03780v1": {
+    "title": "DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
+    "arxiv_id": "2612.03780v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.03735v1": {
+    "title": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
+    "arxiv_id": "2612.03735v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.03638v1": {
+    "title": "PaRDi: Learning to Preserve and Revise with Discrete Diffusion",
+    "arxiv_id": "2612.03638v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.03631v1": {
+    "title": "Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours",
+    "arxiv_id": "2612.03631v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.03629v1": {
+    "title": "Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation",
+    "arxiv_id": "2612.03629v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2611.31891": {
+    "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+    "arxiv_id": "2611.31891",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2611.36706": {
+    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "arxiv_id": "2611.36706",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2611.30134": {
+    "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+    "arxiv_id": "2611.30134",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-03T12:15:17.818128"
   }
 }
