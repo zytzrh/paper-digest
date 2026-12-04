@@ -47,114 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-11-14T16:22:25.673632"
   },
-  "2611.03454v1": {
-    "title": "Online Class Posteriors for Interpretable and Controllable Discrete Diffusion",
-    "arxiv_id": "2611.03454v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-03T17:29:52.091201"
-  },
-  "2610.35219": {
-    "title": "Multi-Agent Relay Thinking",
-    "arxiv_id": "2610.35219",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-03T17:29:52.091201"
-  },
-  "2610.40293": {
-    "title": "MAServeBench: Benchmarking Multi-Agent LLM Serving Systems with Hierarchical Collaboration Workloads",
-    "arxiv_id": "2610.40293",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-03T17:29:52.091201"
-  },
-  "2611.03301v1": {
-    "title": "An Axiomatic Framework for Reinforcement Learning in Open Multi-Agent Systems",
-    "arxiv_id": "2611.03301v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-03T17:29:52.091201"
-  },
-  "2611.03150v1": {
-    "title": "FlowBatt: Flow Matching for Probabilistic Battery Degradation Prediction",
-    "arxiv_id": "2611.03150v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-03T17:29:52.091201"
-  },
-  "2611.03066v1": {
-    "title": "Towards a Trustworthy and Governable Internet of Agentics: An Architectural Perspective on Protocols, Systems, and Services",
-    "arxiv_id": "2611.03066v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-03T17:29:52.091201"
-  },
-  "2611.02912v1": {
-    "title": "A State Change Is Local, Its Consequences Are Not: Dependency-Aware State Revision for Long-Term Agent Memory",
-    "arxiv_id": "2611.02912v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-03T17:29:52.091201"
-  },
-  "2610.41574": {
-    "title": "BYOD: Build Your Own DLM - Efficient Autoregressive-to-Diffusion Language Model Conversion",
-    "arxiv_id": "2610.41574",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-03T17:29:52.091201"
-  },
-  "2610.40191": {
-    "title": "Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement",
-    "arxiv_id": "2610.40191",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-03T17:29:52.091201"
-  },
-  "2611.05066v1": {
-    "title": "VIGOR: Visual Gain Ordering for Hallucination Mitigation in Multimodal Discrete Diffusion Language Models",
-    "arxiv_id": "2611.05066v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-04T17:43:15.279696"
-  },
-  "2610.39813": {
-    "title": "EvoTeam: Multi-Agent Collaboration via Evolving Teams",
-    "arxiv_id": "2610.39813",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-04T17:43:15.279696"
-  },
-  "2611.05266v1": {
-    "title": "Stabilizing On-Policy Targeted Guidance in Agentic Reinforcement Learning",
-    "arxiv_id": "2611.05266v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-04T17:43:15.279696"
-  },
-  "2611.05263v1": {
-    "title": "JHiMA-WebRL: A Joint Hierarchical Multi-Agent Reinforcement Learning Framework for Long-Horizon Web Tasks",
-    "arxiv_id": "2611.05263v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-04T17:43:15.279696"
-  },
-  "2611.05202v1": {
-    "title": "Empirical Bayes Flow Matching for Continuous Cryo-EM Heterogeneity",
-    "arxiv_id": "2611.05202v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-04T17:43:15.279696"
-  },
-  "2611.04977v1": {
-    "title": "GeoFaham: Domain-Specialized Multi-Agent Geospatial Analytics for Disaster Response",
-    "arxiv_id": "2611.04977v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-04T17:43:15.279696"
-  },
-  "2611.04825v1": {
-    "title": "UniFlow: Unified Multi-Scale Flow Matching for Time Series Generation",
-    "arxiv_id": "2611.04825v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-04T17:43:15.279696"
-  },
-  "2611.04774v1": {
-    "title": "Cooperative Multi-Agent Reinforcement Learning with Submodular Trajectory Rewards",
-    "arxiv_id": "2611.04774v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-04T17:43:15.279696"
-  },
-  "2611.04556v1": {
-    "title": "Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems",
-    "arxiv_id": "2611.04556v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-04T17:43:15.279696"
-  },
   "2611.08362v1": {
     "title": "SpecCTMC: Exact Speculative Simulation of Diffusion Language Model Continuous-Time Markov Chains",
     "arxiv_id": "2611.08362v1",
@@ -1024,5 +916,65 @@
     "arxiv_id": "2611.30134",
     "tier": "worth_noting",
     "date_shown": "2026-12-03T12:15:17.818128"
+  },
+  "2612.06003v1": {
+    "title": "Towards Training Your Language Flow Model from Scratch",
+    "arxiv_id": "2612.06003v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-04T18:40:28.028442"
+  },
+  "2612.06298v1": {
+    "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+    "arxiv_id": "2612.06298v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-04T18:40:28.028442"
+  },
+  "2612.06059v1": {
+    "title": "Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization",
+    "arxiv_id": "2612.06059v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-04T18:40:28.028442"
+  },
+  "2612.05702v1": {
+    "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+    "arxiv_id": "2612.05702v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-04T18:40:28.028442"
+  },
+  "2612.05986v1": {
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "arxiv_id": "2612.05986v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-04T18:40:28.028442"
+  },
+  "2612.05939v1": {
+    "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+    "arxiv_id": "2612.05939v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-04T18:40:28.028442"
+  },
+  "2612.05829v1": {
+    "title": "HyFi-Flow: Dependency-Preserving Latent Generation for Hybrid Financial Data Synthesis",
+    "arxiv_id": "2612.05829v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-04T18:40:28.028442"
+  },
+  "2612.03187": {
+    "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
+    "arxiv_id": "2612.03187",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-04T18:40:28.028442"
+  },
+  "2611.40817": {
+    "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+    "arxiv_id": "2611.40817",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-04T18:40:28.028442"
+  },
+  "2612.05163": {
+    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+    "arxiv_id": "2612.05163",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-04T18:40:28.028442"
   }
 }
