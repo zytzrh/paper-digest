@@ -3,37 +3,37 @@
     "title": "Large Language Models with Reinforcement Learning from Human Feedback Approach for Enhancing Explainable Sexism Detection",
     "arxiv_id": "",
     "tier": "must_read",
-    "date_shown": "2026-11-14T16:22:25.673632"
+    "date_shown": "2026-12-05T18:37:35.227206"
   },
   "2512.22925": {
     "title": "Argus: Token Aware Distributed LLM Inference Optimization",
     "arxiv_id": "2512.22925",
     "tier": "must_read",
-    "date_shown": "2026-11-14T16:22:25.673632"
+    "date_shown": "2026-12-05T18:37:35.227206"
   },
   "2506.08551": {
     "title": "DeepForm: Reasoning Large Language Model for Communication System Formulation",
     "arxiv_id": "2506.08551",
     "tier": "must_read",
-    "date_shown": "2026-11-14T16:22:25.673632"
+    "date_shown": "2026-12-05T18:37:35.227206"
   },
   "hash:42bb407ddaa2a80f": {
     "title": "Survey of uncertainty estimation in LLMs - Sources, methods, applications, and challenges",
     "arxiv_id": "",
     "tier": "must_read",
-    "date_shown": "2026-11-14T16:22:25.673632"
+    "date_shown": "2026-12-05T18:37:35.227206"
   },
   "2511.03166": {
     "title": "Measuring Aleatoric and Epistemic Uncertainty in LLMs: Empirical Evaluation on ID and OOD QA Tasks",
     "arxiv_id": "2511.03166",
     "tier": "must_read",
-    "date_shown": "2026-11-14T16:22:25.673632"
+    "date_shown": "2026-12-05T18:37:35.227206"
   },
   "hash:b393ca398012c489": {
     "title": "Conditional Contrastive Confidence-Based Uncertainty Quantification for LLMs",
     "arxiv_id": "",
     "tier": "must_read",
-    "date_shown": "2026-11-14T16:22:25.673632"
+    "date_shown": "2026-12-05T18:37:35.227206"
   },
   "2610.19458": {
     "title": "PFedMA: Who Should Join Next as Federated Multi-Agent Orchestration Evolves?",
@@ -42,10 +42,10 @@
     "date_shown": "2026-11-28T17:55:53.559229"
   },
   "2610.27645": {
-    "title": "CUA-Recovery: Benchmarking Error Recovery in Long-Horizon Computer-Use Agents",
+    "title": "Latent Failure, Distant Repair: Benchmarking and Data Synthesis for Error Recovery of Computer-Use Agents in Long-Horizon Cross-Application Workflows",
     "arxiv_id": "2610.27645",
     "tier": "must_read",
-    "date_shown": "2026-11-14T16:22:25.673632"
+    "date_shown": "2026-12-05T18:37:35.227206"
   },
   "2611.08362v1": {
     "title": "SpecCTMC: Exact Speculative Simulation of Diffusion Language Model Continuous-Time Markov Chains",
@@ -976,5 +976,23 @@
     "arxiv_id": "2612.05163",
     "tier": "worth_noting",
     "date_shown": "2026-12-04T18:40:28.028442"
+  },
+  "2612.03522": {
+    "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
+    "arxiv_id": "2612.03522",
+    "tier": "must_read",
+    "date_shown": "2026-12-05T18:37:35.227206"
+  },
+  "2612.06030v1": {
+    "title": "Flow-based Slice Sampling",
+    "arxiv_id": "2612.06030v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-05T18:37:35.227206"
+  },
+  "2612.05828v1": {
+    "title": "Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows",
+    "arxiv_id": "2612.05828v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-05T18:37:35.227206"
   }
 }
