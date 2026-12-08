@@ -47,42 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.08362v1": {
-    "title": "SpecCTMC: Exact Speculative Simulation of Diffusion Language Model Continuous-Time Markov Chains",
-    "arxiv_id": "2611.08362v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-08T16:29:42.714238"
-  },
-  "2611.08341v1": {
-    "title": "Enhancing Local and Global Structure in Compressed AI Agent Memory",
-    "arxiv_id": "2611.08341v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-08T16:29:42.714238"
-  },
-  "2611.08307v1": {
-    "title": "Measured Coupling for Parallel Decoding in Diffusion Language Models",
-    "arxiv_id": "2611.08307v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-08T16:29:42.714238"
-  },
-  "2611.08196v1": {
-    "title": "SMART: State-based Multi Agent Reasoning Traces for Verification-oriented Problem-Solving",
-    "arxiv_id": "2611.08196v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-08T16:29:42.714238"
-  },
-  "2611.07932v1": {
-    "title": "AttnSR: Attention Step Reward for Long-Horizon Agentic RL",
-    "arxiv_id": "2611.07932v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-08T16:29:42.714238"
-  },
-  "2611.07783v1": {
-    "title": "PBPO: Prefix-Block Policy Optimization for Diffusion Language Models",
-    "arxiv_id": "2611.07783v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-08T16:29:42.714238"
-  },
   "2611.09863v1": {
     "title": "Flow-Guided Target-Space Alignment via Path Consistency",
     "arxiv_id": "2611.09863v1",
@@ -994,5 +958,77 @@
     "arxiv_id": "2612.05828v1",
     "tier": "worth_noting",
     "date_shown": "2026-12-05T18:37:35.227206"
+  },
+  "2612.11458v1": {
+    "title": "ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction",
+    "arxiv_id": "2612.11458v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.06732": {
+    "title": "Unified Continuous Diffusion for Multimodal Modeling",
+    "arxiv_id": "2612.06732",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.11542v1": {
+    "title": "Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models",
+    "arxiv_id": "2612.11542v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.11426v1": {
+    "title": "Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration",
+    "arxiv_id": "2612.11426v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.11277v1": {
+    "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
+    "arxiv_id": "2612.11277v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.11675v1": {
+    "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+    "arxiv_id": "2612.11675v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.11580v1": {
+    "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+    "arxiv_id": "2612.11580v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.11549v1": {
+    "title": "Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations",
+    "arxiv_id": "2612.11549v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.11346v1": {
+    "title": "cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding",
+    "arxiv_id": "2612.11346v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.11158v1": {
+    "title": "Where, When, and How to Steer Diffusion Language Models",
+    "arxiv_id": "2612.11158v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.11033v1": {
+    "title": "Spectral Flow Matching: Stabilizing Stochastic GFlowNets via Frequency-Domain Regularization",
+    "arxiv_id": "2612.11033v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.11008v1": {
+    "title": "Optimizing LLM Personas for the Two-Agent Divergent Association Task",
+    "arxiv_id": "2612.11008v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-08T21:42:57.323241"
   }
 }
