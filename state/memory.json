@@ -47,42 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.09863v1": {
-    "title": "Flow-Guided Target-Space Alignment via Path Consistency",
-    "arxiv_id": "2611.09863v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-09T20:22:57.843403"
-  },
-  "2611.09721v1": {
-    "title": "MemoryDojo: Benchmarking Poisoning Through LLM Agent Memory",
-    "arxiv_id": "2611.09721v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-09T20:22:57.843403"
-  },
-  "2611.09568v1": {
-    "title": "Alignment by Confident Debate: Preference Learning from Multi-Agent Debate",
-    "arxiv_id": "2611.09568v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-09T20:22:57.843403"
-  },
-  "2611.09548v1": {
-    "title": "CoMoFlow: Controllable Protein Conformational Ensemble Generation via Explicit Collective-Mode Modeling",
-    "arxiv_id": "2611.09548v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-09T20:22:57.843403"
-  },
-  "2611.09239v1": {
-    "title": "DUET: Dual-Sparse Inference for Block Diffusion Language Models",
-    "arxiv_id": "2611.09239v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-09T20:22:57.843403"
-  },
-  "2611.09894": {
-    "title": "Video-Coder: Reinforcing Agentic Coding for Video Generation",
-    "arxiv_id": "2611.09894",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-09T20:22:57.843403"
-  },
   "2611.12068v1": {
     "title": "MIRIX-2.0: Multi-Agent Memory System",
     "arxiv_id": "2611.12068v1",
@@ -1030,5 +994,41 @@
     "arxiv_id": "2612.11008v1",
     "tier": "worth_noting",
     "date_shown": "2026-12-08T21:42:57.323241"
+  },
+  "2612.13531v1": {
+    "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+    "arxiv_id": "2612.13531v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-10T00:33:57.564682"
+  },
+  "2612.13634v1": {
+    "title": "Noise Schedule Tuning for Flow Matching",
+    "arxiv_id": "2612.13634v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-10T00:33:57.564682"
+  },
+  "2612.13589v1": {
+    "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+    "arxiv_id": "2612.13589v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-10T00:33:57.564682"
+  },
+  "2612.13552v1": {
+    "title": "Training Language Models to Orchestrate Their Own Exploration",
+    "arxiv_id": "2612.13552v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-10T00:33:57.564682"
+  },
+  "2612.13402v1": {
+    "title": "What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
+    "arxiv_id": "2612.13402v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-10T00:33:57.564682"
+  },
+  "2612.12987v1": {
+    "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+    "arxiv_id": "2612.12987v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-10T00:33:57.564682"
   }
 }
