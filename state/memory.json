@@ -47,90 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.12068v1": {
-    "title": "MIRIX-2.0: Multi-Agent Memory System",
-    "arxiv_id": "2611.12068v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.12852v1": {
-    "title": "What kills $v$-prediction? A Patch-wise PCA Perspective on Pixel-Space Flow Matching",
-    "arxiv_id": "2611.12852v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.10690": {
-    "title": "JoVox: Joint Hierarchical Flow Matching for Lightweight Voxel Generation",
-    "arxiv_id": "2611.10690",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.12856v1": {
-    "title": "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems",
-    "arxiv_id": "2611.12856v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.12705v1": {
-    "title": "Multi-Agent Screening: What Agreement and Acceptance Cannot Tell You",
-    "arxiv_id": "2611.12705v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.12552v1": {
-    "title": "SciMARS: Multi-Agent Recursive Self-Improvement for Closed-Loop Scientific Discovery",
-    "arxiv_id": "2611.12552v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.12314v1": {
-    "title": "A Modular Perspective for Modeling MARL Systems",
-    "arxiv_id": "2611.12314v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.12269v1": {
-    "title": "Agent4Crypto: A Dual-Reflective and Market-Feedback-Aligned LLM-Based Multi-Agent System for Cryptocurrency Trading",
-    "arxiv_id": "2611.12269v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.12222v1": {
-    "title": "PARIS: A multi-agent LLM framework for end-to-end, PRISMA-guided systematic literature reviews with pre-synthesis corpus quality assessment",
-    "arxiv_id": "2611.12222v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.12061v1": {
-    "title": "BARS: Beat-Adaptive Rap Synthesis via Flow Matching",
-    "arxiv_id": "2611.12061v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.12886": {
-    "title": "Reframe: Observation-Aligned Multi-Teacher On-Policy Distillation for Agentic Visual Reasoning",
-    "arxiv_id": "2611.12886",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.05791": {
-    "title": "FlyHash for LLM Agent Memory: An Empirical Validation and a New Application",
-    "arxiv_id": "2611.05791",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.01729": {
-    "title": "ODE Policy: Robot Learning via Action Dynamics, Not Actions",
-    "arxiv_id": "2611.01729",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
-  "2611.09124": {
-    "title": "Toward the Era of Agentic Embodied Intelligence",
-    "arxiv_id": "2611.09124",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-10T17:27:24.140380"
-  },
   "2611.14387v1": {
     "title": "Blurring the Block Boundaries: Overlapping Block Denoising for Efficient Diffusion Language Models",
     "arxiv_id": "2611.14387v1",
@@ -1030,5 +946,59 @@
     "arxiv_id": "2612.12987v1",
     "tier": "worth_noting",
     "date_shown": "2026-12-10T00:33:57.564682"
+  },
+  "2612.16095v1": {
+    "title": "Teaching Masked Diffusion Language Models to Say Nothing",
+    "arxiv_id": "2612.16095v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-11T03:00:36.124200"
+  },
+  "2612.16080v1": {
+    "title": "Towards Membership Inference on the Pretraining Data of Diffusion Language Models",
+    "arxiv_id": "2612.16080v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-11T03:00:36.124200"
+  },
+  "2612.15987v1": {
+    "title": "Optimal Crystal Flow for Fast and Reliable Crystal Generation",
+    "arxiv_id": "2612.15987v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-11T03:00:36.124200"
+  },
+  "2612.15896v1": {
+    "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+    "arxiv_id": "2612.15896v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-11T03:00:36.124200"
+  },
+  "2612.15769v1": {
+    "title": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+    "arxiv_id": "2612.15769v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-11T03:00:36.124200"
+  },
+  "2612.15369v1": {
+    "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+    "arxiv_id": "2612.15369v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-11T03:00:36.124200"
+  },
+  "2612.16310": {
+    "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+    "arxiv_id": "2612.16310",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-11T03:00:36.124200"
+  },
+  "2612.11580": {
+    "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+    "arxiv_id": "2612.11580",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-11T03:00:36.124200"
+  },
+  "2612.14093": {
+    "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+    "arxiv_id": "2612.14093",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-11T03:00:36.124200"
   }
 }
