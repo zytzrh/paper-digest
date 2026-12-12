@@ -47,36 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.14387v1": {
-    "title": "Blurring the Block Boundaries: Overlapping Block Denoising for Efficient Diffusion Language Models",
-    "arxiv_id": "2611.14387v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-11T17:40:27.739271"
-  },
-  "2611.14017v1": {
-    "title": "Personalized Memory Rubrics: Learning What to Remember per User via Rubric-Guided Credit Assignment",
-    "arxiv_id": "2611.14017v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-11T17:40:27.739271"
-  },
-  "2611.14009v1": {
-    "title": "Coding Agent Memory Post-Training II: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via On-Policy Distillation",
-    "arxiv_id": "2611.14009v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-11T17:40:27.739271"
-  },
-  "2611.13742v1": {
-    "title": "Plug-and-Play ADMM for Inverse Problems with Flow Matching Denoiser",
-    "arxiv_id": "2611.13742v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-11T17:40:27.739271"
-  },
-  "2611.13995": {
-    "title": "Lipschitz-Controlled Flow Matching for Robust Image Restoration",
-    "arxiv_id": "2611.13995",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-11T17:40:27.739271"
-  },
   "2611.10486": {
     "title": "Test-Time Scaling for Diffusion Language Models with Frequency-Aware Remasking",
     "arxiv_id": "2611.10486",
@@ -1000,5 +970,71 @@
     "arxiv_id": "2612.14093",
     "tier": "worth_noting",
     "date_shown": "2026-12-11T03:00:36.124200"
+  },
+  "2612.17203v1": {
+    "title": "Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models",
+    "arxiv_id": "2612.17203v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2612.16641v1": {
+    "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport",
+    "arxiv_id": "2612.16641v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2612.17252v1": {
+    "title": "Which SDE Does Bridge Matching Learn from Time Series?",
+    "arxiv_id": "2612.17252v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2612.17207v1": {
+    "title": "Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching",
+    "arxiv_id": "2612.17207v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2612.17124v1": {
+    "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
+    "arxiv_id": "2612.17124v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2612.17043v1": {
+    "title": "Energy-Guided Functional Flow Matching for Soliton Generation",
+    "arxiv_id": "2612.17043v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2612.16864v1": {
+    "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+    "arxiv_id": "2612.16864v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2612.16613v1": {
+    "title": "SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching",
+    "arxiv_id": "2612.16613v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2612.08451": {
+    "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+    "arxiv_id": "2612.08451",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2611.40844": {
+    "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+    "arxiv_id": "2611.40844",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2612.09618": {
+    "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+    "arxiv_id": "2612.09618",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-12T03:00:32.856852"
   }
 }
