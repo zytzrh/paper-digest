@@ -39,19 +39,13 @@
     "title": "PFedMA: Who Should Join Next as Federated Multi-Agent Orchestration Evolves?",
     "arxiv_id": "2610.19458",
     "tier": "worth_noting",
-    "date_shown": "2026-11-28T17:55:53.559229"
+    "date_shown": "2026-12-13T01:46:15.180027"
   },
   "2610.27645": {
     "title": "Latent Failure, Distant Repair: Benchmarking and Data Synthesis for Error Recovery of Computer-Use Agents in Long-Horizon Cross-Application Workflows",
     "arxiv_id": "2610.27645",
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
-  },
-  "2611.10486": {
-    "title": "Test-Time Scaling for Diffusion Language Models with Frequency-Aware Remasking",
-    "arxiv_id": "2611.10486",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-12T17:54:08.838099"
   },
   "2611.16369v1": {
     "title": "Bait: Mitigating Harmful Agentic Reinforcement Learning via Probing Reward Function",
@@ -1036,5 +1030,17 @@
     "arxiv_id": "2612.09618",
     "tier": "worth_noting",
     "date_shown": "2026-12-12T03:00:32.856852"
+  },
+  "2612.17024v1": {
+    "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+    "arxiv_id": "2612.17024v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-13T01:46:15.180027"
+  },
+  "2612.16607v1": {
+    "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+    "arxiv_id": "2612.16607v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-13T01:46:15.180027"
   }
 }
