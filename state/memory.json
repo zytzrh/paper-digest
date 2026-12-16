@@ -1090,5 +1090,35 @@
     "arxiv_id": "2612.06439",
     "tier": "worth_noting",
     "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "hash:08b3108a3686fbd9": {
+    "title": "CUA-Recovery: Benchmarking Error Recovery in Long-Horizon Computer-Use Agents",
+    "arxiv_id": "",
+    "tier": "must_read",
+    "date_shown": "2026-12-16T19:46:18.905389"
+  },
+  "2612.08529": {
+    "title": "Cross-View Predictive Uncertainty Alignment for Bird's-Eye-View Segmentation from Multi-Camera Images",
+    "arxiv_id": "2612.08529",
+    "tier": "must_read",
+    "date_shown": "2026-12-16T19:46:18.905389"
+  },
+  "2612.25069v1": {
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "arxiv_id": "2612.25069v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T19:46:18.905389"
+  },
+  "2612.25039v1": {
+    "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+    "arxiv_id": "2612.25039v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T19:46:18.905389"
+  },
+  "2612.24958v1": {
+    "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+    "arxiv_id": "2612.24958v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T19:46:18.905389"
   }
 }
