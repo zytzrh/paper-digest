@@ -47,36 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.16634v1": {
-    "title": "Machine Learning for Scalable Multi-AP Coordination in IEEE 802.11bn Networks",
-    "arxiv_id": "2611.16634v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-15T16:46:46.996236"
-  },
-  "2611.17052v1": {
-    "title": "Auditing AI peer reviewers: a benchmark on real scientific papers",
-    "arxiv_id": "2611.17052v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-15T16:46:46.996236"
-  },
-  "2611.16986v1": {
-    "title": "Primer: An AI Framework for Instructor-Centered Educational Simulation Creation",
-    "arxiv_id": "2611.16986v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-15T16:46:46.996236"
-  },
-  "2611.16879v1": {
-    "title": "Context Graph: Explainable Multi-Agent Decision Chains in AI-RAN",
-    "arxiv_id": "2611.16879v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-15T16:46:46.996236"
-  },
-  "2611.16517": {
-    "title": "UniSpark: Exploring Hybrid Attention for Multimodal Understanding and Generation",
-    "arxiv_id": "2611.16517",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-15T16:46:46.996236"
-  },
   "2611.18533v1": {
     "title": "ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL",
     "arxiv_id": "2611.18533v1",
@@ -1048,5 +1018,77 @@
     "arxiv_id": "2612.20156",
     "tier": "worth_noting",
     "date_shown": "2026-12-15T07:16:57.098638"
+  },
+  "2612.21970": {
+    "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+    "arxiv_id": "2612.21970",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.24815v1": {
+    "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+    "arxiv_id": "2612.24815v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.23917v1": {
+    "title": "IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation",
+    "arxiv_id": "2612.23917v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.16641": {
+    "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport",
+    "arxiv_id": "2612.16641",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.24761v1": {
+    "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
+    "arxiv_id": "2612.24761v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.24434v1": {
+    "title": "MobiWeaver: A Multi-Agent Framework for Human Mobility Generation with Action-Level Credit Assignment",
+    "arxiv_id": "2612.24434v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.24280v1": {
+    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "arxiv_id": "2612.24280v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.24225v1": {
+    "title": "Optimal Rates for Distribution Learning with Flow Matching on Compact Domains",
+    "arxiv_id": "2612.24225v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.24136v1": {
+    "title": "Reasoning Geometry Guides Agentic Reinforcement Learning",
+    "arxiv_id": "2612.24136v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.04978": {
+    "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+    "arxiv_id": "2612.04978",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.18082": {
+    "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+    "arxiv_id": "2612.18082",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
+  },
+  "2612.06439": {
+    "title": "Flux Learns to Write",
+    "arxiv_id": "2612.06439",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-16T04:38:35.568893"
   }
 }
