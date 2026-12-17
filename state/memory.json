@@ -47,66 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.18533v1": {
-    "title": "ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL",
-    "arxiv_id": "2611.18533v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-16T19:58:58.357539"
-  },
-  "2611.12068": {
-    "title": "MIRIX-2.0: Multi-Agent Memory System",
-    "arxiv_id": "2611.12068",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-16T19:58:58.357539"
-  },
-  "2611.18067v1": {
-    "title": "Agent-as-a-Judge",
-    "arxiv_id": "2611.18067v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-16T19:58:58.357539"
-  },
-  "2611.18543v1": {
-    "title": "Imitation Bootstrapped Multi-Agent Reinforcement Learning",
-    "arxiv_id": "2611.18543v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-16T19:58:58.357539"
-  },
-  "2611.18150v1": {
-    "title": "Who Should Be on the Panel? Task-Conditioned Persona Selection for LLM Trading Agents",
-    "arxiv_id": "2611.18150v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-16T19:58:58.357539"
-  },
-  "2611.17917v1": {
-    "title": "When Cooperation Must Change: Semantic Strategy Unlearning in Multi-Agent Reinforcement Learning",
-    "arxiv_id": "2611.17917v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-16T19:58:58.357539"
-  },
-  "2611.17883v1": {
-    "title": "Securing Multi-Agent Systems by Design",
-    "arxiv_id": "2611.17883v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-16T19:58:58.357539"
-  },
-  "2611.17820v1": {
-    "title": "Aligning AI Teams",
-    "arxiv_id": "2611.17820v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-16T19:58:58.357539"
-  },
-  "2611.17793v1": {
-    "title": "MASTARS: Multi-Agent Sequential Trajectory Augmentation with Return-Conditioned Subgoals",
-    "arxiv_id": "2611.17793v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-16T19:58:58.357539"
-  },
-  "2611.12901": {
-    "title": "Rethinking in Spikes: Mitigating Hallucinations in MDLMs with Step-Aware Decoding",
-    "arxiv_id": "2611.12901",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-16T19:58:58.357539"
-  },
   "2611.21478v1": {
     "title": "Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility",
     "arxiv_id": "2611.21478v1",
@@ -1120,5 +1060,53 @@
     "arxiv_id": "2612.24958v1",
     "tier": "worth_noting",
     "date_shown": "2026-12-16T19:46:18.905389"
+  },
+  "2612.26899v1": {
+    "title": "Fast Block Diffusion Training via Multi-Mask Context Sharing",
+    "arxiv_id": "2612.26899v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-17T16:15:16.815727"
+  },
+  "2612.26556v1": {
+    "title": "Conditioning Placement and Inter-Agent Propagation in Joint Diffusion Models",
+    "arxiv_id": "2612.26556v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-17T16:15:16.815727"
+  },
+  "2612.26432v1": {
+    "title": "Auxiliary Tasks for Mitigating Shortcut Learning in Autoregressive and Diffusion Language Models",
+    "arxiv_id": "2612.26432v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-17T16:15:16.815727"
+  },
+  "2612.26721v1": {
+    "title": "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models",
+    "arxiv_id": "2612.26721v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-17T16:15:16.815727"
+  },
+  "2612.26460v1": {
+    "title": "Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series",
+    "arxiv_id": "2612.26460v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-17T16:15:16.815727"
+  },
+  "2612.26329v1": {
+    "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning",
+    "arxiv_id": "2612.26329v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-17T16:15:16.815727"
+  },
+  "2612.10899": {
+    "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+    "arxiv_id": "2612.10899",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-17T16:15:16.815727"
+  },
+  "2612.24939": {
+    "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+    "arxiv_id": "2612.24939",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-17T16:15:16.815727"
   }
 }
