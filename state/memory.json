@@ -47,54 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.21478v1": {
-    "title": "Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility",
-    "arxiv_id": "2611.21478v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-17T18:55:44.982427"
-  },
-  "2611.21454v1": {
-    "title": "Comments on \"Deep Fréchet Regression\"",
-    "arxiv_id": "2611.21454v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-17T18:55:44.982427"
-  },
-  "2611.21439v1": {
-    "title": "A Reinforcement Learning Method to Navigate SMEFT Operator Space",
-    "arxiv_id": "2611.21439v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-17T18:55:44.982427"
-  },
-  "2611.21404v1": {
-    "title": "Efficient Modeling of Multi-Agent Systems via Structure-Aware Physics-Informed Learning",
-    "arxiv_id": "2611.21404v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-17T18:55:44.982427"
-  },
-  "2611.21250v1": {
-    "title": "Stream of Belief: Eliciting Collective Intelligence through Latent Belief Dynamics",
-    "arxiv_id": "2611.21250v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-17T18:55:44.982427"
-  },
-  "2611.21019v1": {
-    "title": "MemDoctor: Stage-wise Error Attribution and Repair for MLLM Agent Memory",
-    "arxiv_id": "2611.21019v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-17T18:55:44.982427"
-  },
-  "2611.20983v1": {
-    "title": "GRACE: Parallel Best-of-N Multi-Agent Analysis of Closed-Form Questions over Dataframes with Guardrail Selection and Adaptive Retry",
-    "arxiv_id": "2611.20983v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-17T18:55:44.982427"
-  },
-  "2611.20891v1": {
-    "title": "From Recursion to Convolution: Parallel Self-Improvement for Multi-Agent Systems",
-    "arxiv_id": "2611.20891v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-17T18:55:44.982427"
-  },
   "2611.23134v1": {
     "title": "Correcting Flows with Marginal Matching",
     "arxiv_id": "2611.23134v1",
@@ -1108,5 +1060,47 @@
     "arxiv_id": "2612.24939",
     "tier": "worth_noting",
     "date_shown": "2026-12-17T16:15:16.815727"
+  },
+  "2612.29437v1": {
+    "title": "Joint Discrete Diffusion",
+    "arxiv_id": "2612.29437v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-18T16:02:43.749038"
+  },
+  "2612.29267v1": {
+    "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+    "arxiv_id": "2612.29267v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-18T16:02:43.749038"
+  },
+  "2612.29041v1": {
+    "title": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
+    "arxiv_id": "2612.29041v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-18T16:02:43.749038"
+  },
+  "2612.29037v1": {
+    "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+    "arxiv_id": "2612.29037v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-18T16:02:43.749038"
+  },
+  "2612.28946v1": {
+    "title": "Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness",
+    "arxiv_id": "2612.28946v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-18T16:02:43.749038"
+  },
+  "2612.28745v1": {
+    "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
+    "arxiv_id": "2612.28745v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-18T16:02:43.749038"
+  },
+  "2612.28717v1": {
+    "title": "Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution",
+    "arxiv_id": "2612.28717v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-18T16:02:43.749038"
   }
 }
