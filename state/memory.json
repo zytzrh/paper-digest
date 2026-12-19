@@ -47,84 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.23134v1": {
-    "title": "Correcting Flows with Marginal Matching",
-    "arxiv_id": "2611.23134v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.23119v1": {
-    "title": "Dynamic Task Allocation with Dialogue",
-    "arxiv_id": "2611.23119v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.22576v1": {
-    "title": "ReMaRL: Learning to Unmask and Remask in Frozen Diffusion Language Models",
-    "arxiv_id": "2611.22576v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.23142v1": {
-    "title": "Mind the Gap: A Deployed Multi-Agent System for Documentation Maintenance",
-    "arxiv_id": "2611.23142v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.22873v1": {
-    "title": "Path-Aligned Constraint Equivariance",
-    "arxiv_id": "2611.22873v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.22609v1": {
-    "title": "Task Convergent Flow Matching for Generative Robotics",
-    "arxiv_id": "2611.22609v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.22549v1": {
-    "title": "Physically Admissible Generative Flow Matching for Sparse Flow Reconstruction",
-    "arxiv_id": "2611.22549v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.22497v1": {
-    "title": "Towards Data-Efficient, Real-Time World Models",
-    "arxiv_id": "2611.22497v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.22461v1": {
-    "title": "Surfacing Disagreement Beats Resolving It: A Gated Ablation Study of Provenance-Weighted Memory for Multi-Agent Debate",
-    "arxiv_id": "2611.22461v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.22275": {
-    "title": "Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration",
-    "arxiv_id": "2611.22275",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.19559": {
-    "title": "ResWAM: Learning What Changes, Not What Stays, for World-Action Models",
-    "arxiv_id": "2611.19559",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.11657": {
-    "title": "Inside the Trading Loop: Markets, Models, and Moves with LLM Agents",
-    "arxiv_id": "2611.11657",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
-  "2611.17610": {
-    "title": "More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs",
-    "arxiv_id": "2611.17610",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-18T18:37:19.474478"
-  },
   "2611.24845v1": {
     "title": "Vibe-Trading: Towards Agent-Native Trading",
     "arxiv_id": "2611.24845v1",
@@ -591,7 +513,7 @@
     "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
     "arxiv_id": "2612.03187",
     "tier": "worth_noting",
-    "date_shown": "2026-12-04T18:40:28.028442"
+    "date_shown": "2026-12-19T15:20:17.942645"
   },
   "2611.40817": {
     "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
@@ -1102,5 +1024,23 @@
     "arxiv_id": "2612.28717v1",
     "tier": "worth_noting",
     "date_shown": "2026-12-18T16:02:43.749038"
+  },
+  "2612.28783v1": {
+    "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+    "arxiv_id": "2612.28783v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-19T15:20:17.942645"
+  },
+  "2612.28759v1": {
+    "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+    "arxiv_id": "2612.28759v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-19T15:20:17.942645"
+  },
+  "2612.28290": {
+    "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+    "arxiv_id": "2612.28290",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-19T15:20:17.942645"
   }
 }
