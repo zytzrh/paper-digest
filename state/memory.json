@@ -47,60 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.24845v1": {
-    "title": "Vibe-Trading: Towards Agent-Native Trading",
-    "arxiv_id": "2611.24845v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-19T18:49:57.461985"
-  },
-  "2611.24240v1": {
-    "title": "ViLFlow: Parallel Vision-Language Generation with Continuous Latent Flows",
-    "arxiv_id": "2611.24240v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-19T18:49:57.461985"
-  },
-  "2611.24839v1": {
-    "title": "Kaer: Security-Aware Replanning for Multi-Agent Systems",
-    "arxiv_id": "2611.24839v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-19T18:49:57.461985"
-  },
-  "2611.24764v1": {
-    "title": "Horizontal Flow Matching for Single-Cell Spatiotemporal Dynamics",
-    "arxiv_id": "2611.24764v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-19T18:49:57.461985"
-  },
-  "2611.24697v1": {
-    "title": "Depth Before Breadth: Reverse-to-Forward Curriculum with Advantage Decomposition for LLM Agent",
-    "arxiv_id": "2611.24697v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-19T18:49:57.461985"
-  },
-  "2611.24636v1": {
-    "title": "Clover-35B-A3B-Preview Technical Report",
-    "arxiv_id": "2611.24636v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-19T18:49:57.461985"
-  },
-  "2611.24422v1": {
-    "title": "Resolution as Attention for Efficient Agent Memory Perception",
-    "arxiv_id": "2611.24422v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-19T18:49:57.461985"
-  },
-  "2611.24290v1": {
-    "title": "Beyond Corpus-Driven Imitation: Evolving Musical Mindsets in the Agentic Orchestra via Quantum Reinforcement Learning",
-    "arxiv_id": "2611.24290v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-19T18:49:57.461985"
-  },
-  "2611.24221v1": {
-    "title": "Learning to Coordinate: LLM-Guided Workflow Evolution for Token-Efficient Red Teaming",
-    "arxiv_id": "2611.24221v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-19T18:49:57.461985"
-  },
   "2611.26427v1": {
     "title": "MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management",
     "arxiv_id": "2611.26427v1",
