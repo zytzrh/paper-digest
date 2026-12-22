@@ -1006,5 +1006,71 @@
     "arxiv_id": "",
     "tier": "worth_noting",
     "date_shown": "2026-12-21T19:39:23.198183"
+  },
+  "2612.35191v1": {
+    "title": "TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation",
+    "arxiv_id": "2612.35191v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.24815": {
+    "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+    "arxiv_id": "2612.24815",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.35473v1": {
+    "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+    "arxiv_id": "2612.35473v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.35149v1": {
+    "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+    "arxiv_id": "2612.35149v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.35016v1": {
+    "title": "A Unified Perspective on Cooperative Multi-Agent Reinforcement Learning",
+    "arxiv_id": "2612.35016v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.35007v1": {
+    "title": "Flexible Reveal-Orders for Reinforcement Learning of Masked Diffusion Language Models",
+    "arxiv_id": "2612.35007v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.34994v1": {
+    "title": "Emergent Communication Topologies from Local Reasoning Refinements in Multi-Agent Systems",
+    "arxiv_id": "2612.34994v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.34917v1": {
+    "title": "Laminar Latent Diffusion",
+    "arxiv_id": "2612.34917v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.33947": {
+    "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+    "arxiv_id": "2612.33947",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.34628": {
+    "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "arxiv_id": "2612.34628",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.29781": {
+    "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+    "arxiv_id": "2612.29781",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-22T17:22:03.110107"
   }
 }
