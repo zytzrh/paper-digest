@@ -1072,5 +1072,53 @@
     "arxiv_id": "2612.29781",
     "tier": "worth_noting",
     "date_shown": "2026-12-22T17:22:03.110107"
+  },
+  "2612.37545v1": {
+    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "arxiv_id": "2612.37545v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-23T16:59:52.543145"
+  },
+  "2612.37294v1": {
+    "title": "When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?",
+    "arxiv_id": "2612.37294v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-23T16:59:52.543145"
+  },
+  "2612.37618v1": {
+    "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+    "arxiv_id": "2612.37618v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-23T16:59:52.543145"
+  },
+  "2612.37570v1": {
+    "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "arxiv_id": "2612.37570v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-23T16:59:52.543145"
+  },
+  "2612.37546v1": {
+    "title": "Value Anchored Reinforcement Learning in Many-Agent Systems",
+    "arxiv_id": "2612.37546v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-23T16:59:52.543145"
+  },
+  "2612.37295v1": {
+    "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models",
+    "arxiv_id": "2612.37295v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-23T16:59:52.543145"
+  },
+  "2612.36815v1": {
+    "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+    "arxiv_id": "2612.36815v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-23T16:59:52.543145"
+  },
+  "2612.34253": {
+    "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+    "arxiv_id": "2612.34253",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-23T16:59:52.543145"
   }
 }
