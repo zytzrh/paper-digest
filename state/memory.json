@@ -47,66 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.27865v1": {
-    "title": "SLICR: Strategy Logic-Guided Multi-Agent Reinforcement Learning",
-    "arxiv_id": "2611.27865v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-23T21:52:57.486777"
-  },
-  "2611.27839v1": {
-    "title": "Beyond Self-Critique: Epistemic Convergence Control for Multi-Agent Research Verification",
-    "arxiv_id": "2611.27839v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-23T21:52:57.486777"
-  },
-  "2611.27653v1": {
-    "title": "Late-Time Dynamics of Flow Matching: Distance Geometry and Learning",
-    "arxiv_id": "2611.27653v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-23T21:52:57.486777"
-  },
-  "2611.27652v1": {
-    "title": "Auditing Post-Training Unlearning in Diffusion Language Models using Sparse Autoencoders",
-    "arxiv_id": "2611.27652v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-23T21:52:57.486777"
-  },
-  "2611.27631v1": {
-    "title": "Learning Inside Types: Epistemic Typestates for Safe Multi-Agent Reinforcement Learning",
-    "arxiv_id": "2611.27631v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-23T21:52:57.486777"
-  },
-  "2611.27556v1": {
-    "title": "Bringing AI Assistance to the Beznau Nuclear Power Plant: A Hierarchical System of LLM Agents for Reactor Monitoring",
-    "arxiv_id": "2611.27556v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-23T21:52:57.486777"
-  },
-  "2611.27536v1": {
-    "title": "Open CDLM: A Benchmark and Library for Continuous Diffusion Language Models",
-    "arxiv_id": "2611.27536v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-23T21:52:57.486777"
-  },
-  "2611.27483v1": {
-    "title": "From Manufacturing Event Logs to Simulation: Enabling SMEs with Agentic AI for SimPy Simulation Generation",
-    "arxiv_id": "2611.27483v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-23T21:52:57.486777"
-  },
-  "2611.27368v1": {
-    "title": "Testing for Coordination Failures in Cooperative Multi-Agent Reinforcement Learning",
-    "arxiv_id": "2611.27368v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-23T21:52:57.486777"
-  },
-  "2611.24636": {
-    "title": "Clover-35B-A3B-Preview Technical Report",
-    "arxiv_id": "2611.24636",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-23T21:52:57.486777"
-  },
   "2611.31063v1": {
     "title": "From Local Errors to System Failures: Modeling and Benchmarking Error Propagation in Multi-Agent LLM Systems",
     "arxiv_id": "2611.31063v1",
@@ -1120,5 +1060,29 @@
     "arxiv_id": "2612.34253",
     "tier": "worth_noting",
     "date_shown": "2026-12-23T16:59:52.543145"
+  },
+  "2612.39703v1": {
+    "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+    "arxiv_id": "2612.39703v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-24T16:59:36.029156"
+  },
+  "2612.39676v1": {
+    "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+    "arxiv_id": "2612.39676v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-24T16:59:36.029156"
+  },
+  "2612.39594v1": {
+    "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+    "arxiv_id": "2612.39594v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-24T16:59:36.029156"
+  },
+  "2612.39527v1": {
+    "title": "Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation",
+    "arxiv_id": "2612.39527v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-24T16:59:36.029156"
   }
 }
