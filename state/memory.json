@@ -47,12 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.31063v1": {
-    "title": "From Local Errors to System Failures: Modeling and Benchmarking Error Propagation in Multi-Agent LLM Systems",
-    "arxiv_id": "2611.31063v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-24T20:28:38.006557"
-  },
   "2611.33098v1": {
     "title": "Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance",
     "arxiv_id": "2611.33098v1",
@@ -1084,5 +1078,53 @@
     "arxiv_id": "2612.39527v1",
     "tier": "worth_noting",
     "date_shown": "2026-12-24T16:59:36.029156"
+  },
+  "2612.41435v1": {
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "arxiv_id": "2612.41435v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-25T17:01:26.403520"
+  },
+  "2612.41338v1": {
+    "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+    "arxiv_id": "2612.41338v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-25T17:01:26.403520"
+  },
+  "2612.41075v1": {
+    "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+    "arxiv_id": "2612.41075v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-25T17:01:26.403520"
+  },
+  "2612.41057v1": {
+    "title": "Nesterov Policy Optimization",
+    "arxiv_id": "2612.41057v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-25T17:01:26.403520"
+  },
+  "2612.41017v1": {
+    "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+    "arxiv_id": "2612.41017v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-25T17:01:26.403520"
+  },
+  "2612.40989v1": {
+    "title": "Correcting Stochastic Sampling in Coupled Flow Matching",
+    "arxiv_id": "2612.40989v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-25T17:01:26.403520"
+  },
+  "2612.40912v1": {
+    "title": "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning",
+    "arxiv_id": "2612.40912v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-25T17:01:26.403520"
+  },
+  "2612.39594": {
+    "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+    "arxiv_id": "2612.39594",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-25T17:01:26.403520"
   }
 }
