@@ -47,54 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.33098v1": {
-    "title": "Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance",
-    "arxiv_id": "2611.33098v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-25T19:43:53.049518"
-  },
-  "2611.33005v1": {
-    "title": "Leto: Utility-Centric Agent Memory",
-    "arxiv_id": "2611.33005v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-25T19:43:53.049518"
-  },
-  "2611.32812v1": {
-    "title": "Breaking the Joint Action Space Dependence in Distributionally Robust Multi-Agent Reinforcement Learning",
-    "arxiv_id": "2611.32812v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-25T19:43:53.049518"
-  },
-  "2611.32645v1": {
-    "title": "TeamFlowRL: Online Policy Optimization of Decentralized Flow Policies for Multi-Agent Coordination",
-    "arxiv_id": "2611.32645v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-25T19:43:53.049518"
-  },
-  "2611.32496v1": {
-    "title": "Assessing Robustness to Catastrophic Forgetting in Continual Deep Reinforcement Learning for Cyber-Physical Systems",
-    "arxiv_id": "2611.32496v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-25T19:43:53.049518"
-  },
-  "2611.32416v1": {
-    "title": "On the Importance of Hidden-State Refinement in Masked Diffusion Language Models",
-    "arxiv_id": "2611.32416v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-25T19:43:53.049518"
-  },
-  "2611.32406v1": {
-    "title": "BEACON: Learning Observation-Conditioned Starting Points for Guided Conditional Flow Matching in Microscopy",
-    "arxiv_id": "2611.32406v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-25T19:43:53.049518"
-  },
-  "2611.32380v1": {
-    "title": "The Activity Geometry of Discrete Generative Sampling",
-    "arxiv_id": "2611.32380v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-25T19:43:53.049518"
-  },
   "2611.34290v1": {
     "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
     "arxiv_id": "2611.34290v1",
@@ -1126,5 +1078,17 @@
     "arxiv_id": "2612.39594",
     "tier": "worth_noting",
     "date_shown": "2026-12-25T17:01:26.403520"
+  },
+  "2612.40937v1": {
+    "title": "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design",
+    "arxiv_id": "2612.40937v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-26T15:59:56.433628"
+  },
+  "2612.31967": {
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "arxiv_id": "2612.31967",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-26T15:59:56.433628"
   }
 }
