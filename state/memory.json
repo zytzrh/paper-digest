@@ -39,67 +39,13 @@
     "title": "PFedMA: Who Should Join Next as Federated Multi-Agent Orchestration Evolves?",
     "arxiv_id": "2610.19458",
     "tier": "worth_noting",
-    "date_shown": "2026-12-13T01:46:15.180027"
+    "date_shown": "2026-12-27T16:46:43.095583"
   },
   "2610.27645": {
     "title": "Latent Failure, Distant Repair: Benchmarking and Data Synthesis for Error Recovery of Computer-Use Agents in Long-Horizon Cross-Application Workflows",
     "arxiv_id": "2610.27645",
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
-  },
-  "2611.34290v1": {
-    "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-    "arxiv_id": "2611.34290v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-26T19:24:10.281902"
-  },
-  "2611.34634v1": {
-    "title": "LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search",
-    "arxiv_id": "2611.34634v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-26T19:24:10.281902"
-  },
-  "2611.34536v1": {
-    "title": "Kant-Q: A Q-Learning Algorithm for Kantian Equilibrium in Symmetric Markov Games",
-    "arxiv_id": "2611.34536v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-26T19:24:10.281902"
-  },
-  "2611.34440v1": {
-    "title": "vSFT: Learning to Verbally Tune Agents at Test Time",
-    "arxiv_id": "2611.34440v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-26T19:24:10.281902"
-  },
-  "2611.34327v1": {
-    "title": "MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems",
-    "arxiv_id": "2611.34327v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-26T19:24:10.281902"
-  },
-  "2611.34278v1": {
-    "title": "Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems",
-    "arxiv_id": "2611.34278v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-26T19:24:10.281902"
-  },
-  "2611.34215v1": {
-    "title": "PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence",
-    "arxiv_id": "2611.34215v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-26T19:24:10.281902"
-  },
-  "2611.28010": {
-    "title": "Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations",
-    "arxiv_id": "2611.28010",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-26T19:24:10.281902"
-  },
-  "hash:3406bf42aba51344": {
-    "title": "[Blog] Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "arxiv_id": "",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-26T19:24:10.281902"
   },
   "2611.34818v1": {
     "title": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss",
@@ -1090,5 +1036,11 @@
     "arxiv_id": "2612.31967",
     "tier": "worth_noting",
     "date_shown": "2026-12-26T15:59:56.433628"
+  },
+  "2612.37946": {
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "arxiv_id": "2612.37946",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-27T16:46:43.095583"
   }
 }
