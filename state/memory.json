@@ -47,30 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2611.34818v1": {
-    "title": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss",
-    "arxiv_id": "2611.34818v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-27T19:19:27.262796"
-  },
-  "2611.34603v1": {
-    "title": "VisualMontage: Manipulating the Beliefs of Vision-Language Agents with Authentic Image Sequences",
-    "arxiv_id": "2611.34603v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-27T19:19:27.262796"
-  },
-  "2611.34211v1": {
-    "title": "Compute-Aware Submodular Online Learning in Open Multi-Agent Systems",
-    "arxiv_id": "2611.34211v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-27T19:19:27.262796"
-  },
-  "2611.34158v1": {
-    "title": "Strategic and Robust Task Allocation for Combat Objectives in Adversarial Multi-Agent Environments",
-    "arxiv_id": "2611.34158v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-11-27T19:19:27.262796"
-  },
   "2611.37801v1": {
     "title": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
     "arxiv_id": "2611.37801v1",
@@ -1042,5 +1018,17 @@
     "arxiv_id": "2612.37946",
     "tier": "worth_noting",
     "date_shown": "2026-12-27T16:46:43.095583"
+  },
+  "2612.37545": {
+    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "arxiv_id": "2612.37545",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-28T20:36:19.814836"
+  },
+  "2612.40654v1": {
+    "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
+    "arxiv_id": "2612.40654v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-28T20:36:19.814836"
   }
 }
