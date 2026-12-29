@@ -1030,5 +1030,35 @@
     "arxiv_id": "2612.40654v1",
     "tier": "worth_noting",
     "date_shown": "2026-12-28T20:36:19.814836"
+  },
+  "2612.45269v1": {
+    "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+    "arxiv_id": "2612.45269v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-29T17:41:32.403669"
+  },
+  "2612.45072v1": {
+    "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+    "arxiv_id": "2612.45072v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-29T17:41:32.403669"
+  },
+  "2612.44796v1": {
+    "title": "Does Noise Hide the Prompt? Provable Injectivity and Prompt Recovery in Diffusion Language Models",
+    "arxiv_id": "2612.44796v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-29T17:41:32.403669"
+  },
+  "2612.44787v1": {
+    "title": "Beyond Value Prediction: Local Action Fidelity in Centralized Action-Value Critics for Multi-Agent Continuous Control",
+    "arxiv_id": "2612.44787v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-29T17:41:32.403669"
+  },
+  "2612.44536v1": {
+    "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
+    "arxiv_id": "2612.44536v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-29T17:41:32.403669"
   }
 }
