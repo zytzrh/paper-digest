@@ -1060,5 +1060,83 @@
     "arxiv_id": "2612.44536v1",
     "tier": "worth_noting",
     "date_shown": "2026-12-29T17:41:32.403669"
+  },
+  "2612.43363": {
+    "title": "Human-Centered Reinforcement Learning",
+    "arxiv_id": "2612.43363",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.47173v1": {
+    "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+    "arxiv_id": "2612.47173v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.47006v1": {
+    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+    "arxiv_id": "2612.47006v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.46914v1": {
+    "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+    "arxiv_id": "2612.46914v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.46851v1": {
+    "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
+    "arxiv_id": "2612.46851v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.46785v1": {
+    "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+    "arxiv_id": "2612.46785v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.46772v1": {
+    "title": "A Deep Dive into Privileged Critics for Agentic RL",
+    "arxiv_id": "2612.46772v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.46738v1": {
+    "title": "MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World",
+    "arxiv_id": "2612.46738v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.46643v1": {
+    "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+    "arxiv_id": "2612.46643v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.46553v1": {
+    "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+    "arxiv_id": "2612.46553v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.46439v1": {
+    "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+    "arxiv_id": "2612.46439v1",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.46239": {
+    "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+    "arxiv_id": "2612.46239",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
+  },
+  "2612.37570": {
+    "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "arxiv_id": "2612.37570",
+    "tier": "worth_noting",
+    "date_shown": "2026-12-30T19:07:50.481008"
   }
 }
