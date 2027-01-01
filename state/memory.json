@@ -1150,5 +1150,59 @@
     "arxiv_id": "2612.48259v1",
     "tier": "worth_noting",
     "date_shown": "2026-12-31T17:41:07.413855"
+  },
+  "2612.51000v1": {
+    "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+    "arxiv_id": "2612.51000v1",
+    "tier": "worth_noting",
+    "date_shown": "2027-01-01T17:55:29.908435"
+  },
+  "2612.50992v1": {
+    "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+    "arxiv_id": "2612.50992v1",
+    "tier": "worth_noting",
+    "date_shown": "2027-01-01T17:55:29.908435"
+  },
+  "2612.50755v1": {
+    "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
+    "arxiv_id": "2612.50755v1",
+    "tier": "worth_noting",
+    "date_shown": "2027-01-01T17:55:29.908435"
+  },
+  "2612.50504v1": {
+    "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+    "arxiv_id": "2612.50504v1",
+    "tier": "worth_noting",
+    "date_shown": "2027-01-01T17:55:29.908435"
+  },
+  "2612.50291v1": {
+    "title": "Generative Energy-Based Models via Attractor Modeling",
+    "arxiv_id": "2612.50291v1",
+    "tier": "worth_noting",
+    "date_shown": "2027-01-01T17:55:29.908435"
+  },
+  "2612.48191": {
+    "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+    "arxiv_id": "2612.48191",
+    "tier": "worth_noting",
+    "date_shown": "2027-01-01T17:55:29.908435"
+  },
+  "2612.46643": {
+    "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+    "arxiv_id": "2612.46643",
+    "tier": "worth_noting",
+    "date_shown": "2027-01-01T17:55:29.908435"
+  },
+  "2612.49053": {
+    "title": "Image Generation Is Not Pixel Reconstruction",
+    "arxiv_id": "2612.49053",
+    "tier": "worth_noting",
+    "date_shown": "2027-01-01T17:55:29.908435"
+  },
+  "2612.48731": {
+    "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+    "arxiv_id": "2612.48731",
+    "tier": "worth_noting",
+    "date_shown": "2027-01-01T17:55:29.908435"
   }
 }
