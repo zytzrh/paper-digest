@@ -47,90 +47,6 @@
     "tier": "must_read",
     "date_shown": "2026-12-05T18:37:35.227206"
   },
-  "2612.04274v1": {
-    "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
-    "arxiv_id": "2612.04274v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2612.03943v1": {
-    "title": "Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry",
-    "arxiv_id": "2612.03943v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2612.03884v1": {
-    "title": "Learning over Imagined Observations for N-Agent Ad Hoc Teamwork",
-    "arxiv_id": "2612.03884v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2612.03882v1": {
-    "title": "Eq-WaLa: Equivariant Augmentation and Regularization for Wavelet Latent Flow Matching",
-    "arxiv_id": "2612.03882v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2612.03867v1": {
-    "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
-    "arxiv_id": "2612.03867v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2612.03855v1": {
-    "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies",
-    "arxiv_id": "2612.03855v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2612.03780v1": {
-    "title": "DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
-    "arxiv_id": "2612.03780v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2612.03735v1": {
-    "title": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
-    "arxiv_id": "2612.03735v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2612.03638v1": {
-    "title": "PaRDi: Learning to Preserve and Revise with Discrete Diffusion",
-    "arxiv_id": "2612.03638v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2612.03631v1": {
-    "title": "Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours",
-    "arxiv_id": "2612.03631v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2612.03629v1": {
-    "title": "Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation",
-    "arxiv_id": "2612.03629v1",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2611.31891": {
-    "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
-    "arxiv_id": "2611.31891",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2611.36706": {
-    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-    "arxiv_id": "2611.36706",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
-  "2611.30134": {
-    "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
-    "arxiv_id": "2611.30134",
-    "tier": "worth_noting",
-    "date_shown": "2026-12-03T12:15:17.818128"
-  },
   "2612.06003v1": {
     "title": "Towards Training Your Language Flow Model from Scratch",
     "arxiv_id": "2612.06003v1",
@@ -177,7 +93,7 @@
     "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
     "arxiv_id": "2612.03187",
     "tier": "worth_noting",
-    "date_shown": "2026-12-19T15:20:17.942645"
+    "date_shown": "2027-01-02T16:44:48.420385"
   },
   "2611.40817": {
     "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
